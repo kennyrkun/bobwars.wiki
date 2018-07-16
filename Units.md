@@ -1,7 +1,8 @@
 # Units
 
 ### Bob
-bob can move (at a speed of .1f pixels per something). nothing else.
+the internet copy pasta bob. fights google+ for the freedom of the youtube comment section
 
 ### Google Plus
-not implemented
+not implemented -- Google Plus, the terrible social media platform forced upon the world by Google.
+
