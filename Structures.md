@@ -2,7 +2,8 @@
 In general, structures are entities that build or house [Units](https://github.com/kennyrkun/bobwars/wiki/Units). Structures cannot be moved after creation.
 
 ### Comment Section
-Produces Bob entities.
+what produces bobs
 
-### Google Plus
+### Google
 not implemented
+will be what creates Google+s.
